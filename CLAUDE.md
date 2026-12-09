@@ -73,10 +73,17 @@ Regras:
 
 ## Formato de entrega
 
-Ao concluir uma entrega, responda assim, só com fatos verificados:
+Toda resposta sobre uma tarefa começa com o status numa frase direta, uma destas:
+
+- **Foi feito e já está ativo.** Publicado e conferido em produção.
+- **Foi feito, falta publicar.** Pronto; aguardando deploy ou merge.
+- **Está em andamento.** Ainda trabalhando; diga em uma linha o que falta.
+- **Está parado: <motivo>.** Depende do dono; diga exatamente o que precisa dele.
+
+Depois, só fatos verificados:
 
 ```
-**Status:** Publicação concluída.
+**Foi feito e já está ativo.**
 
 **O que foi feito:** <resumo das alterações>
 
@@ -85,4 +92,4 @@ Ao concluir uma entrega, responda assim, só com fatos verificados:
 **Acesso ao projeto:** <link real da aplicação>
 ```
 
-Se algo não foi concluído, diga no Status o que falta e por quê. Nunca invente link.
+Nunca use a primeira frase para algo que não foi conferido. Nunca invente link.
